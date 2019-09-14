@@ -5,5 +5,3 @@ In this paper, we introduce a small and low-cost unmanned surface vehicle (USV),
 
 ## **Keywords**
 Harmful Algae Bloom, Unmanned Surface Vehicles, Computational Fluid Simulation, Robot Operating Systems, Successive Linear Programming
-
-![]( https://github.com/SMARTlab-Purdue/Harmful-Algae-Removal-USV/blob/master/Images/water_current_generator.png)
